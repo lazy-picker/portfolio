@@ -6,38 +6,47 @@ export default function Background() {
       aria-hidden
       className="pointer-events-none fixed inset-0 -z-10 overflow-hidden"
     >
-      {/* warm paper stains / age marks */}
-      <div className="ink-drift absolute top-[10%] left-[8%] h-[28rem] w-[24rem] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(130,75,30,0.18),rgba(130,75,30,0.04)_55%,transparent_72%)] blur-2xl mix-blend-multiply" />
+      {/* big age stains */}
+      <div className="ink-drift absolute top-[8%] left-[6%] h-[30rem] w-[26rem] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(125,68,24,0.22),rgba(125,68,24,0.05)_55%,transparent_72%)] blur-2xl mix-blend-multiply" />
       <div
-        className="ink-drift absolute top-[55%] right-[6%] h-[22rem] w-[20rem] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(120,65,25,0.16),transparent_70%)] blur-2xl mix-blend-multiply"
+        className="ink-drift absolute top-[52%] right-[5%] h-[24rem] w-[22rem] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(115,60,22,0.2),transparent_70%)] blur-2xl mix-blend-multiply"
         style={{ animationDelay: "-9s" }}
       />
       <div
-        className="ink-drift absolute -bottom-28 left-[35%] h-[24rem] w-[28rem] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(110,60,22,0.14),transparent_70%)] blur-3xl mix-blend-multiply"
+        className="ink-drift absolute -bottom-24 left-[32%] h-[26rem] w-[32rem] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(100,52,18,0.18),transparent_72%)] blur-3xl mix-blend-multiply"
         style={{ animationDelay: "-17s" }}
       />
+      <div className="absolute top-[38%] left-[58%] h-44 w-56 -rotate-12 rounded-[60%_40%_55%_45%] bg-[radial-gradient(ellipse_at_center,rgba(120,62,20,0.13),transparent_72%)] blur-xl mix-blend-multiply" />
+      <div className="absolute top-[72%] left-[12%] h-36 w-52 rotate-6 rounded-[45%_55%_50%_50%] bg-[radial-gradient(ellipse_at_center,rgba(130,72,26,0.12),transparent_72%)] blur-xl mix-blend-multiply" />
 
       {/* subtle grid */}
-      <div className="absolute inset-0 opacity-[0.35] [background-image:linear-gradient(to_right,rgba(60,38,18,0.05)_1px,transparent_1px),linear-gradient(to_bottom,rgba(60,38,18,0.05)_1px,transparent_1px)] [background-size:64px_64px] [mask-image:radial-gradient(ellipse_72%_58%_at_50%_0%,black_5%,transparent_75%)]" />
+      <div className="absolute inset-0 opacity-[0.28] [background-image:linear-gradient(to_right,rgba(60,38,18,0.05)_1px,transparent_1px),linear-gradient(to_bottom,rgba(60,38,18,0.05)_1px,transparent_1px)] [background-size:64px_64px] [mask-image:radial-gradient(ellipse_72%_58%_at_50%_0%,black_5%,transparent_75%)]" />
 
       {/* coffee ring and ink splatter */}
       <div
-        className="absolute top-[18%] right-[9%] h-40 w-40 rounded-full opacity-[0.45] mix-blend-multiply"
+        className="absolute top-[18%] right-[9%] h-40 w-40 rounded-full opacity-[0.5] mix-blend-multiply"
         style={{
           background:
-            "radial-gradient(circle, transparent 58%, rgba(120,72,32,0.05) 59%, rgba(120,72,32,0.16) 66%, rgba(120,72,32,0.05) 74%, transparent 76%)",
+            "radial-gradient(circle, transparent 58%, rgba(110,62,24,0.06) 59%, rgba(110,62,24,0.2) 66%, rgba(110,62,24,0.06) 74%, transparent 76%)",
         }}
       />
       <div
-        className="absolute top-[18%] right-[9%] h-40 w-40 rounded-full opacity-[0.3] mix-blend-multiply"
+        className="absolute top-[18%] right-[9%] h-40 w-40 rounded-full opacity-[0.35] mix-blend-multiply"
         style={{
           background:
-            "radial-gradient(circle at 62% 74%, transparent 66%, rgba(120,72,32,0.14) 68%, transparent 71%)",
+            "radial-gradient(circle at 62% 74%, transparent 66%, rgba(110,62,24,0.16) 68%, transparent 71%)",
         }}
       />
-      <div className="absolute top-[53%] left-[7%] h-1.5 w-1.5 rotate-12 rounded-[60%_40%_55%_45%] bg-ink/20 blur-[0.4px]" />
-      <div className="absolute top-[54%] left-[8%] h-1 w-1 rounded-full bg-ink/15" />
-      <div className="absolute bottom-[14%] right-[18%] h-2 w-2.5 -rotate-6 rounded-[45%_55%_40%_60%] bg-ink/[0.13] blur-[0.5px]" />
+      {/* stains */}
+      <div className="absolute top-[62%] right-[14%] h-28 w-40 rotate-[18deg] rounded-[55%_45%_60%_40%] bg-[radial-gradient(ellipse_at_center,rgba(115,60,20,0.16),rgba(115,60,20,0.04)_55%,transparent_75%)] blur-md mix-blend-multiply" />
+      <div className="absolute top-[26%] left-[18%] h-20 w-32 -rotate-[12deg] rounded-[50%_50%_45%_55%] bg-[radial-gradient(ellipse_at_center,rgba(125,70,28,0.14),transparent_72%)] blur-md mix-blend-multiply" />
+      <div className="absolute bottom-[28%] left-[42%] h-16 w-28 rotate-[8deg] rounded-[60%_40%_50%_50%] bg-[radial-gradient(ellipse_at_center,rgba(100,52,18,0.1),transparent_75%)] blur-sm mix-blend-multiply" />
+      {/* ink splatter */}
+      <div className="absolute top-[53%] left-[7%] h-1.5 w-1.5 rotate-12 rounded-[60%_40%_55%_45%] bg-[#3a2412]/25 blur-[0.4px]" />
+      <div className="absolute top-[54%] left-[8%] h-1 w-1 rounded-full bg-[#3a2412]/20" />
+      <div className="absolute top-[55.5%] left-[6.5%] h-[3px] w-[3px] rounded-full bg-[#3a2412]/15" />
+      <div className="absolute bottom-[14%] right-[18%] h-2 w-2.5 -rotate-6 rounded-[45%_55%_40%_60%] bg-[#3a2412]/18 blur-[0.5px]" />
+      <div className="absolute top-[34%] right-[28%] h-1 w-1.5 rotate-45 rounded-full bg-[#3a2412]/12" />
 
       {/* drafting circle */}
       <svg
@@ -126,15 +135,21 @@ export default function Background() {
         }}
       />
 
-      {/* torn edge silhouette */}
+      {/* torn / burnt irregular edge */}
       <div
-        className="absolute inset-0 opacity-[0.55] mix-blend-multiply"
+        className="absolute inset-0 opacity-[0.7] mix-blend-multiply"
         style={{
           background:
-            "linear-gradient(to bottom, rgba(55,28,10,0.35), transparent 4%, transparent 96%, rgba(55,28,10,0.35)), linear-gradient(to right, rgba(55,28,10,0.28), transparent 3%, transparent 97%, rgba(55,28,10,0.28))",
+            "linear-gradient(to bottom, rgba(40,16,4,0.62), rgba(70,30,8,0.18) 3%, transparent 6%, transparent 94%, rgba(70,30,8,0.2) 97%, rgba(35,14,3,0.68)), linear-gradient(to right, rgba(40,16,4,0.55), rgba(70,30,8,0.15) 2.2%, transparent 5%, transparent 95%, rgba(70,30,8,0.16) 97.8%, rgba(35,14,3,0.6))",
           filter: "url(#tornPaper)",
         }}
       />
+
+      {/* scorched corner spots */}
+      <div className="absolute top-0 left-0 h-40 w-48 bg-[radial-gradient(ellipse_at_top_left,rgba(30,10,2,0.45),rgba(80,35,10,0.18)_35%,transparent_70%)] mix-blend-multiply" />
+      <div className="absolute top-0 right-0 h-36 w-44 bg-[radial-gradient(ellipse_at_top_right,rgba(30,10,2,0.4),rgba(80,35,10,0.16)_35%,transparent_70%)] mix-blend-multiply" />
+      <div className="absolute bottom-0 left-0 h-44 w-52 bg-[radial-gradient(ellipse_at_bottom_left,rgba(28,10,2,0.5),rgba(75,32,8,0.2)_35%,transparent_72%)] mix-blend-multiply" />
+      <div className="absolute bottom-0 right-0 h-44 w-52 bg-[radial-gradient(ellipse_at_bottom_right,rgba(28,10,2,0.48),rgba(75,32,8,0.18)_35%,transparent_72%)] mix-blend-multiply" />
 
       {/* subtle ember glow spots near edges (very gentle) */}
       <div

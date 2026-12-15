@@ -14,17 +14,25 @@ npm run dev
 
 Open http://localhost:3000.
 
+## Deploy to GitHub Pages
+
+This repo includes a GitHub Actions workflow (`.github/workflows/deploy.yml`)
+that builds and deploys the static export to GitHub Pages on every push to
+`main`.
+
+1. Push to `main`.
+2. In GitHub repo settings, set **Pages → Source** to **GitHub Actions**.
+3. The site publishes at `https://<username>.github.io/portfolio/`.
+
 ## Deploy to Vercel
 
-The project is a standard Next.js app, so Vercel needs no configuration:
+You can also deploy on Vercel:
 
 ```bash
-npm i -g vercel
-vercel
+npx vercel
 ```
 
-Or push the folder to a Git repo and import it at
-[vercel.com/new](https://vercel.com/new). Every push redeploys automatically.
+Or import the repo at [vercel.com/new](https://vercel.com/new).
 
 ## Where to edit things
 
