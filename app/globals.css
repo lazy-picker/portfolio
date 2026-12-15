@@ -1,6 +1,11 @@
+@import url("https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=EB+Garamond:wght@400;500;600&family=IM+Fell+English+SC&display=swap");
 @import "tailwindcss";
 
 @theme {
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "EB Garamond", Georgia, "Times New Roman", serif;
+  --font-hand: "Caveat", "Segoe Script", cursive;
+  --font-label: "IM Fell English SC", Georgia, serif;
   --color-paper: #e2c989;
   --color-paper-light: #f0e2bf;
   --color-card: #dcc890;
@@ -11,11 +16,6 @@
   --color-gold: #b27d30;
   --color-line: #a88952;
   --color-rust: #8a3a1a;
-
-  --font-display: var(--font-cormorant), Georgia, "Times New Roman", serif;
-  --font-sans: var(--font-eb-garamond), Georgia, "Times New Roman", serif;
-  --font-hand: var(--font-caveat), "Segoe Script", cursive;
-  --font-label: var(--font-fell-sc), Georgia, serif;
 }
 
 @layer base {
